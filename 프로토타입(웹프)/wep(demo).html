@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>글로벌 큐레이터 (데모버전)</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      background-color: #f9fafb;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      color: #007AFF;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .demo-badge {
+      background-color: #ffbb33;
+      color: white;
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 5px;
+      margin-left: 8px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #007AFF;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px 80px;
+      background: linear-gradient(to bottom, #e8f0ff, #ffffff);
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    .hero .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .btn-primary {
+      background-color: #007AFF;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+
+    .btn-primary:hover {
+      background-color: #005fcc;
+    }
+
+    .btn-outline {
+      background-color: white;
+      border: 2px solid #007AFF;
+      color: #007AFF;
+      padding: 10px 22px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .btn-outline:hover {
+      background-color: #007AFF;
+      color: white;
+    }
+
+    section.trends {
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .trends h3 {
+      font-size: 28px;
+      margin-bottom: 40px;
+    }
+
+    .trend-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .card-content {
+      padding: 20px;
+      text-align: left;
+    }
+
+    .card-content h4 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .demo-label {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #999;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+      color: #666;
+      background-color: #fdfdfd;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 헤더 -->
+  <header>
+    <h1>글로벌 큐레이터 <span class="demo-badge">DEMO</span></h1>
+    <nav>
+      <a href="wep(demo).html">홈</a>
+      <a href="explote(demo).html">탐색</a>
+      <a href="trend(demo).html">트렌드</a>
+      <a href="#">소개</a>
+    </nav>
+  </header>
+
+  <!-- 히어로 섹션 -->
+  <section class="hero">
+    <h2>🌍 세상을 한눈에, 글로벌 큐레이터</h2>
+    <p>현재 데모 버전입니다. 실제 뉴스 데이터는 연동 예정이에요.</p>
+    <div class="buttons">
+      <button class="btn-primary">오늘의 트렌드 보기</button>
+      <button class="btn-outline">탐색 시작하기</button>
+    </div>
+  </section>
+
+  <!-- 오늘의 글로벌 트렌드 -->
+  <section class="trends">
+    <h3>오늘의 글로벌 트렌드 (Demo)</h3>
+    <div class="trend-grid">
+
+      <div class="card">
+        <div class="card-content">
+          <h4>🇰🇷 한국 — AI 산업 급성장</h4>
+          <p>정부와 민간이 함께 AI 스타트업을 적극 지원 중입니다.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <h4>🇺🇸 미국 — 테크 기업 재편 움직임</h4>
+          <p>대형 IT 기업들의 인수합병이 활발하게 이루어지고 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <h4>🇯🇵 일본 — 전자상거래 확산</h4>
+          <p>온라인 쇼핑 시장이 빠르게 성장하며 유통 패러다임 변화 중입니다.</p>
+        </div>
+      </div>
+
+    </div>
+    <p class="demo-label">※ 더 많은 트렌드는 추후 업데이트 예정입니다.</p>
+  </section>
+
+  <!-- 푸터 -->
+  <footer>
+    © 2025 글로벌 큐레이터 | Demo Prototype | HTML & CSS
+  </footer>
+
+</body>
+</html>
